@@ -2,7 +2,7 @@ This is the Tips & Tricks page for codi.vim. It is a place to put features that 
 
 ## Fullscreen scratch
 
-This snippet allows you to work with codi.vim _always_ in fullscreen mode, it also enhances buffer names and remembers scratch contents (by not deleting the buffer but hiding it). In this example the mapping <kbd>Leader</kbd>+<kbd>Leader</kbd> is used but this can be customized to be anything you like.
+Taken from this [medium post](https://medium.com/p/d876a2c17f?source=linkShare-fa0c1597a8b0-1535357197). This snippet allows you to work with codi.vim _always_ in fullscreen mode, it also enhances buffer names and remembers scratch contents (by not deleting the buffer but hiding it). In this example the mapping <kbd>Leader</kbd>+<kbd>Leader</kbd> is used but this can be customized to be anything you like.
 
 The `nmap <buffer> ...` which gets mapped from within the buffer overwrites the outer mapping and instead, hides the current scratchpad instead of spawning a new instance from within a scratchpad, when this scratchpad is hidden the outer `nmap <buffer> ...` will be executed again, showing the scratchpad if it existed or creating a new empty one if it didn't.
 
