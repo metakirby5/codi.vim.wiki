@@ -11,4 +11,4 @@ vim.g["codi#virtual_text"] = "0"
 ```
 
 
-
+Thanks to wisdom **[henriquehbr](https://github.com/henriquehbr)** for discover the solution
